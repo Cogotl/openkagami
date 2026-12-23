@@ -5,3 +5,4 @@ venv/
 models/
 config/
 cam/
+*.jpg
